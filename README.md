@@ -4,11 +4,11 @@ A sleek and responsive landing page built with **Next.js**, **Tailwind CSS**, an
 
 ## 📸 Preview
 
-![Landing Page Preview](./public/assets/images/preview.jpg) <!-- You can change this path to an actual screenshot -->
+![Landing Page Preview](./public//assets//images/brand-landing-page.png) <!-- You can change this path to an actual screenshot -->
 
 ## 🚀 Live Demo
 
-👉 [View Live Site](https://your-vercel-url.vercel.app)
+👉 [View Live Site](https://clothes-brand-landing-page.vercel.app/)
 
 ---
 
